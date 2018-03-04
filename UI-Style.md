@@ -44,6 +44,6 @@ font 18 #434343 (dark gray 66%)
 
 ### Status
 
-font 21 #434343 (dark gray 66%)
+font 21 #6c6c6c (gray 50%)
 
 ### Switch <---> text distance: 12
