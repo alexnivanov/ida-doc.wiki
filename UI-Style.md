@@ -1,5 +1,3 @@
-# UI Style
-
 ## General
 
 ### Font: Open Sans Condensed Light
