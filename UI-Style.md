@@ -10,6 +10,8 @@ Title 24, Regular 18, Small 16, Tiny 14
 
 ## Details
 
+### Info bg #EFEFEF
+
 ### Navigation title, back - 18 white
 
 ### Small text and buttons:
