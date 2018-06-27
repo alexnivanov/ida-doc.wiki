@@ -38,6 +38,7 @@ later convert this PFX into a JKS
 _Step 1:_ You can use this openssl command to generate the PFX file
 openssl pkcs12 -export -in my.crt -inkey my.key -certfile my.ca-bundle -out my.pfx
 I have sent the above required files ( bundle and the certificate ) to your email address.
+
 _Step 2:_ https://support.comodo.com/index.php?/Knowledgebase/Article/View/711/0/pfxp12-to-jks-java-keystore
 
 ## Useful links:
